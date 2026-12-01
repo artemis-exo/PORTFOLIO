@@ -1,0 +1,7 @@
+node_modules/
+.vercel/
+.DS_Store
+*.log
+temp_folder_1/
+temp_folder_2/
+.vercel

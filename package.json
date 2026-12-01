@@ -1,0 +1,17 @@
+{
+  "name": "vedaant-portfolio",
+  "version": "1.0.0",
+  "description": "Vedaant Bisht — Personal Portfolio",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node dev.mjs"
+  },
+  "keywords": [],
+  "author": "Vedaant Bisht",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "type": "module"
+}
